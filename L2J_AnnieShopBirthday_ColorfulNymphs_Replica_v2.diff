@@ -2763,7 +2763,7 @@ index b0b8fc04094..6a3c8a80000 100644
  		<effectPoint>1</effectPoint>
 +		<conditions>
 +			<condition name="OpInstantzone">
-+				<instanceId>0</instanceId>
++				<instanceId>354</instanceId>
 +			</condition>
 +			<condition name="OpTargetNpc">
 +				<npcIds>
@@ -2791,7 +2791,7 @@ index b0b8fc04094..6a3c8a80000 100644
  		<effectPoint>1</effectPoint>
 +		<conditions>
 +			<condition name="OpInstantzone">
-+				<instanceId>0</instanceId>
++				<instanceId>354</instanceId>
 +			</condition>
 +			<condition name="OpTargetNpc">
 +				<npcIds>
@@ -2820,7 +2820,7 @@ index b0b8fc04094..6a3c8a80000 100644
  		<effectPoint>1</effectPoint>
 +		<conditions>
 +			<condition name="OpInstantzone">
-+				<instanceId>0</instanceId>
++				<instanceId>354</instanceId>
 +			</condition>
 +		</conditions>
 +		<effects>
