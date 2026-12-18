@@ -2528,7 +2528,7 @@ index 00000000000..b2d2dd1c07d
 +++ dist/game/data/scripts/events/AnnieShopBirthday/config.xml
 @@ -0,0 +1,42 @@
 +<?xml version="1.0" encoding="UTF-8"?>
-+<event name="Annie's Store" active="18 11 2026-16 12 2026" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/eventConfig.xsd">
++<event name="Annie's Store" active="12 11 2025-10 12 2025" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/eventConfig.xsd">
 +	<spawnlist>
 +		<add npc="34814" x="-14143" y="123213" z="-3104" heading="31969" /> <!-- Gludio -->
 +		<add npc="34814" x="16387" y="142846" z="-2683" heading="14387" /> <!-- Dion -->
